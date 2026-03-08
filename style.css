@@ -1,0 +1,177 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+     /* font-family: "Inter", sans-serif; */
+}
+body{
+    background-color: white;
+    
+}
+/* common class */
+.container{
+    width: 78.33%;
+    margin: 0 auto;
+    /* border: 1px solid red; */
+}
+.btn{
+    background-color: #FF136F;
+    padding: 14px 45px ;
+    border: none;
+    border-radius: 6px;
+    font: 16px;
+    font-weight: bold;
+    color: white;
+    box-shadow: 0 4px px 0 #000000;
+    cursor: pointer;
+  
+    /* border: 2px solid #872BFF; */
+    transition: all 0.5s;
+}
+.heading{
+   margin-bottom: 25px;
+    font-size: 18px;
+    font-weight: 200;
+
+    
+}
+
+
+
+
+#header{
+    margin-top: 30px;
+    margin-bottom: 40px;
+}
+#header-container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+#banner{
+    margin-bottom: 40px;
+}
+#banner-container{
+    display: flex;
+    background-color: #FEEAE9;
+    justify-content: space-between;
+    align-items: end;
+    gap: 40px;
+
+
+}
+.banner-content{
+    padding: 26px;
+    padding-bottom: 80px;
+}
+.banner-content *{
+    margin-bottom: 10px;
+}
+.banner-content h1{
+    font-size: 56px;
+    font-weight: bold;
+}
+.banner-content p{
+    font-family: "Inter", sans-serif;
+    font-size: 16px;
+    line-height: 26px;
+    color: #4E4E4E;
+}
+.banner-content h2{
+    color:#FF136F;
+    font-size: 41px;
+}
+.banner-img {
+    width: 400px;
+    padding: 15px;
+    justify-content: center;
+    
+}
+#catagoties{
+    margin-bottom: 90px;
+}
+
+.catagories-card-box{
+    display: flex;
+    justify-content:space-between;
+    align-items: center;
+    gap: 20px;
+}
+.catagories-card{
+    display: flex;
+    background-color: #FF9C35;
+    color: white;
+    padding: 15px;
+    width: 360px;
+    justify-content: space-evenly;
+    align-items: center;
+    border-radius: 16px;
+}
+.catagories-card h3{
+    font-size: 30px;
+}
+#product{
+    margin-bottom: 80px;
+}
+.product-card-box{
+    display:flex;
+    gap: 30px;
+    padding: 25px;
+    
+    
+}
+.product-card-box *{
+    margin-bottom: 22px;
+
+}
+.product-card{
+text-align: center;
+border: 2px solid #929292;
+border-radius: 20px;
+}
+.product-card h4{
+    font-size: 24px;
+    color: #1F1F1F;
+}
+.product-card p{
+    font-size: 18px;
+    color: #4E4E4E;
+}
+.black-btn{
+    background-color: black;
+    color: white;
+    border-radius: 6px;
+}
+#footer-container {
+    text-align: center;
+    padding:100px 0 ;
+    background-color: #FFF2F1;
+}
+#footer-container *{
+    margin-bottom: 20px;
+}
+.subscribe h2{
+    font-size: 32px;
+    color: #1F1F1F;
+    font-weight: bold;
+}
+.subscribe p{
+    font-size: 16px;
+    color: #707070;
+    font-weight: medium;
+}
+
+
+.subscribe input{
+ padding: 10px 120px;  
+}
+
+.subscribe button{
+    
+}
+
+
+
+
