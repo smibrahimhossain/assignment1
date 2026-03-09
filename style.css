@@ -17,21 +17,18 @@ body{
 }
 .btn{
     background-color: #FF136F;
-    padding: 14px 45px ;
-    border: none;
-    border-radius: 6px;
+    padding: 11px 45px ;
     font: 16px;
     font-weight: bold;
     color: white;
-    box-shadow: 0 4px px 0 #000000;
     cursor: pointer;
-  
-    /* border: 2px solid #872BFF; */
     transition: all 0.5s;
+    border: none;
+    border-radius: 6px;
 }
 .heading{
    margin-bottom: 25px;
-    font-size: 18px;
+    font-size: 20px;
     font-weight: 200;
 
     
@@ -167,6 +164,9 @@ width: 33%;
     color: white;
     border-radius: 6px;
 }
+#footer{
+    margin-bottom: 40px;
+}
 #footer-container {
     text-align: center;
     padding:100px 0 ;
@@ -188,7 +188,9 @@ width: 33%;
 
 
 .subscribe input{
- padding: 10px 120px;  
+ padding: 10px 120px;
+border: 1px solid #929292;
+ border-radius: 6px; 
 }
 
 /* responsive */
@@ -244,6 +246,14 @@ width: 33%;
         width: 66%;
         vertical-align: middle;
     }
+    #footer-container {
+    padding: 50px 0;
+    }
+    .subscribe input {
+    padding: 10px 64px;
+    padding-left: 92px;
+    margin-left: 31px;
+    }
 
 }
 
@@ -262,12 +272,37 @@ width: 33%;
     .container {
         width: 98%;
     }
+     .banner-content h1 {
+        font-size: 26px;
+    }
+    .banner-content p {
+        font-size: 11px;
+    }
     #banner-container{
         padding: 0;
     }
     .banner-img img{
         width: 100%;
     vertical-align: middle;
+    }
+    .subscribe input {
+            margin-left: 0;
+            width: 100%;
+            text-align: center;
+    }
+    .fix_btn{
+        width: 100%;
+
+    }
+    .subscribe h2 {
+    font-size: 20px;
+    }
+    .subscribe p {
+    font-size: 15px;
+    letter-spacing: 2px;
+    }
+    #footer {
+    margin-top: -63px;
     }
 }
     
